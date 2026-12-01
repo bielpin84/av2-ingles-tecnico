@@ -20,14 +20,12 @@ export function MissionHeader({ phaseIndex, score }: Props) {
               SOFTWARE RELEASE MISSION
             </h1>
             <p className="text-[11px] text-muted-foreground">
-              v2.0 · international dev team · release preparation
+              v2.0 / international dev team / release preparation
             </p>
           </div>
         </div>
         <div className="flex items-center gap-2 rounded-lg bg-muted px-3 py-2">
-          <span className="text-[10px] font-semibold tracking-widest text-muted-foreground uppercase">
-            Score
-          </span>
+          <span className="text-[10px] font-semibold text-muted-foreground">Score</span>
           <span className="font-mono text-base font-semibold tabular-nums text-foreground">
             {score}
           </span>

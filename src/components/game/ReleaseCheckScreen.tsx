@@ -21,15 +21,15 @@ export function ReleaseCheckScreen({ flags, onDeploy }: { flags: Flags; onDeploy
   return (
     <div className="app-bg flex min-h-screen flex-col">
       <main className="mx-auto w-full max-w-4xl flex-1 px-6 py-14">
-        <p className="anim-fade-up text-xs font-bold tracking-widest text-muted-foreground uppercase">
-          All phases completed · final verification
+        <p className="anim-fade-up text-xs font-bold text-muted-foreground">
+          All phases completed: final verification
         </p>
         <h1 className="anim-fade-up delay-1 mt-2 font-display text-4xl font-bold tracking-tight text-foreground">
           RELEASE CHECK
         </h1>
         <p className="anim-fade-up delay-2 mt-3 max-w-2xl text-muted-foreground">
           The build pipeline verifies every condition before the deployment can start. This is the
-          same logic the mission used all along — now written as code.
+          same logic the mission used all along, now written as code.
         </p>
 
         <pre className="anim-fade-up delay-2 card-soft mt-8 overflow-x-auto rounded-2xl p-5 font-mono text-[13px] leading-relaxed">

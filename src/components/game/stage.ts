@@ -34,9 +34,9 @@ export const STAGE_BORDER: Record<string, string> = {
 
 /** Filled chips/circles: white ink everywhere except the yellow RESULT stage. */
 export const STAGE_ON_FILL: Record<string, string> = {
-  routine: "text-primary-foreground",
-  action: "text-primary-foreground",
-  history: "text-primary-foreground",
+  routine: "text-card",
+  action: "text-card",
+  history: "text-card",
   result: "text-foreground",
-  future: "text-primary-foreground",
+  future: "text-card",
 };

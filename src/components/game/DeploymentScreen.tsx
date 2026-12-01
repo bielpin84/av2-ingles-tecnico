@@ -63,8 +63,8 @@ export function DeploymentScreen({ onDone }: { onDone: () => void }) {
 
           <div className="mt-6 h-2 overflow-hidden rounded-full bg-muted">
             <div
-              className="h-full rounded-full bg-primary transition-all duration-700 ease-out"
-              style={{ width: `${progress}%` }}
+              className="h-full rounded-full bg-primary transition-transform duration-700 ease-out"
+              style={{ transform: `scaleX(${progress / 100})`, transformOrigin: "left" }}
             />
           </div>
           <p className="mt-2 text-right font-mono text-xs text-muted-foreground">{progress}%</p>

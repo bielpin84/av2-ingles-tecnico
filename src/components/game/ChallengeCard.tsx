@@ -75,7 +75,7 @@ export function ChallengeCard({
       {/* Source context */}
       <div className="mt-5 flex items-center gap-2 text-xs text-muted-foreground">
         <SourceIcon className="h-3.5 w-3.5" />
-        <span className="font-semibold tracking-wide uppercase">{challenge.sourceLabel}</span>
+        <span className="font-semibold ">{challenge.sourceLabel}</span>
       </div>
 
       {/* Situation: chat bubble or document line */}
@@ -176,7 +176,7 @@ export function ChallengeCard({
             {challenge.feedbackWrong}
           </p>
           <p className="mt-2 font-mono text-xs text-muted-foreground">
-            score: -25 · try another option
+            score: -25, try another option
           </p>
         </div>
       )}
@@ -212,7 +212,7 @@ export function ChallengeCard({
               <p
                 className={`font-display text-sm font-bold tracking-wide ${STAGE_TEXT_CLASS(phase.id)}`}
               >
-                PHASE COMPLETE — {phase.title} ✓
+                PHASE COMPLETE: {phase.title} ✓
               </p>
               <p className="mt-1.5 text-sm leading-relaxed text-foreground/85">{phase.summary}</p>
             </div>

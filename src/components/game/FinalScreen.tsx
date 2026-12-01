@@ -27,9 +27,7 @@ export function FinalScreen({ score, onRestart }: { score: number; onRestart: ()
         </p>
 
         <div className="anim-fade-up delay-3 card-soft mt-10 rounded-2xl p-6">
-          <h2 className="font-display text-xs font-bold tracking-widest text-muted-foreground uppercase">
-            Release summary
-          </h2>
+          <h2 className="font-display text-xs font-bold text-muted-foreground">Release summary</h2>
           <ul className="mt-4 grid gap-2.5 sm:grid-cols-2">
             {SUMMARY.map((item) => (
               <li key={item} className="flex items-center gap-2.5 text-sm text-foreground">
@@ -41,9 +39,7 @@ export function FinalScreen({ score, onRestart }: { score: number; onRestart: ()
         </div>
 
         <div className="anim-fade-up delay-4 card-soft mt-4 rounded-2xl p-6 text-center">
-          <p className="text-xs font-bold tracking-widest text-muted-foreground uppercase">
-            Mission Score
-          </p>
+          <p className="text-xs font-bold text-muted-foreground">Mission Score</p>
           <p className="mt-1 font-mono text-5xl font-bold tabular-nums text-foreground">{score}</p>
           <p className="mt-3 inline-flex items-center gap-2 rounded-full bg-primary px-4 py-1.5 text-sm font-semibold text-primary-foreground">
             <Trophy className="h-4 w-4" />

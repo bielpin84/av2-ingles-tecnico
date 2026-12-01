@@ -23,7 +23,7 @@ export function StatusPanel({ flags, log }: Props) {
   return (
     <aside className="space-y-4">
       <section className="card-soft anim-fade-up delay-1 rounded-2xl p-5">
-        <h2 className="flex items-center gap-2 font-display text-xs font-bold tracking-widest text-muted-foreground uppercase">
+        <h2 className="flex items-center gap-2 font-display text-xs font-bold text-muted-foreground">
           Project Status
         </h2>
         <ul className="mt-3 space-y-2.5">
@@ -49,7 +49,7 @@ export function StatusPanel({ flags, log }: Props) {
       </section>
 
       <section className="card-soft anim-fade-up delay-2 rounded-2xl p-5">
-        <h2 className="flex items-center gap-2 font-display text-xs font-bold tracking-widest text-muted-foreground uppercase">
+        <h2 className="flex items-center gap-2 font-display text-xs font-bold text-muted-foreground">
           <ScrollText className="h-3.5 w-3.5" />
           Dev Log
         </h2>
