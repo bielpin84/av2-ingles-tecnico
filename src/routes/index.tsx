@@ -1,4 +1,3 @@
-import { createFileRoute } from "@tanstack/react-router";
 import { useReducer } from "react";
 import { ChallengeCard } from "@/components/game/ChallengeCard";
 import { DeploymentScreen } from "@/components/game/DeploymentScreen";
@@ -10,31 +9,7 @@ import { StatusPanel } from "@/components/game/StatusPanel";
 import { phases } from "@/game/content";
 import { gameReducer, initialState } from "@/game/engine";
 
-export const Route = createFileRoute("/")({
-  head: () => ({
-    meta: [
-      {
-        title: "Software Release Mission | Inglês Técnico AV2",
-      },
-      {
-        name: "description",
-        content:
-          "Use technical English to complete team messages, update the project and deploy version 2.0. Inglês Técnico · AV2.",
-      },
-      { property: "og:title", content: "Software Release Mission" },
-      {
-        property: "og:description",
-        content:
-          "Read team messages, choose the English that fits and deploy version 2.0. Inglês Técnico · AV2.",
-      },
-      { property: "og:type", content: "website" },
-      { name: "twitter:card", content: "summary_large_image" },
-    ],
-  }),
-  component: GamePage,
-});
-
-function GamePage() {
+export function GamePage() {
   const [state, dispatch] = useReducer(gameReducer, initialState);
 
   if (state.screen === "intro") {

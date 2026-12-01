@@ -12,16 +12,11 @@ const PIPELINE = [
   },
 ];
 
-export function ReleaseCheckScreen({
-  flags,
-  onDeploy,
-}: {
-  flags: Flags;
-  onDeploy: () => void;
-}) {
+export function ReleaseCheckScreen({ flags, onDeploy }: { flags: Flags; onDeploy: () => void }) {
   const stepDone = (key: keyof Flags | null) =>
     key === null ? flags.bugsFixed && flags.documentationUpdated : flags[key];
-  const approved = flags.bugsFixed && flags.documentationUpdated && flags.testingCompleted && flags.releasePlanned;
+  const approved =
+    flags.bugsFixed && flags.documentationUpdated && flags.testingCompleted && flags.releasePlanned;
 
   return (
     <div className="app-bg flex min-h-screen flex-col">
@@ -38,7 +33,7 @@ export function ReleaseCheckScreen({
         </p>
 
         <pre className="anim-fade-up delay-2 card-soft mt-8 overflow-x-auto rounded-2xl p-5 font-mono text-[13px] leading-relaxed">
-{`if (
+          {`if (
   bugsFixed &&
   documentationUpdated &&
   testingCompleted &&
@@ -69,7 +64,11 @@ export function ReleaseCheckScreen({
                     done ? "text-success" : "text-destructive"
                   }`}
                 >
-                  {done ? <CheckCircle2 className="h-4 w-4" /> : <ShieldAlert className="h-4 w-4" />}
+                  {done ? (
+                    <CheckCircle2 className="h-4 w-4" />
+                  ) : (
+                    <ShieldAlert className="h-4 w-4" />
+                  )}
                   {done ? "satisfied" : "missing"}
                 </p>
               </div>

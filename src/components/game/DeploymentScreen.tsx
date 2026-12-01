@@ -51,7 +51,11 @@ export function DeploymentScreen({ onDone }: { onDone: () => void }) {
                     />
                   )}
                   {name}
-                  {active && <span className="font-mono text-xs font-normal text-muted-foreground">running…</span>}
+                  {active && (
+                    <span className="font-mono text-xs font-normal text-muted-foreground">
+                      running…
+                    </span>
+                  )}
                 </li>
               );
             })}

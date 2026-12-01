@@ -56,10 +56,7 @@ export const initialState: GameState = {
 /** Release condition: all required flags must be satisfied. */
 export function releaseCheck(flags: Flags): boolean {
   return (
-    flags.bugsFixed &&
-    flags.documentationUpdated &&
-    flags.testingCompleted &&
-    flags.releasePlanned
+    flags.bugsFixed && flags.documentationUpdated && flags.testingCompleted && flags.releasePlanned
   );
 }
 

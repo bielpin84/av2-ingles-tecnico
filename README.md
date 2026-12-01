@@ -1,29 +1,16 @@
-# Welcome to your Lovable project
+# Software Release Mission
 
-This project was built with [Lovable](https://lovable.dev).
+Jogo educativo de inglês técnico que simula as etapas de lançamento de software. Responda aos desafios de cinco fases para preparar a versão 2.0.
 
-## Build with Lovable
+## Executar localmente
 
-Open your project in the [Lovable editor](https://lovable.dev) and keep building.
-
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: connect the project to GitHub and every change made in Lovable is committed straight to your repository.
-- **Full ownership**: this code is yours. Push to your repository and your changes sync back into Lovable, ready for your next prompt.
-
-## Development
-
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
+Instale Node.js e npm e execute:
 
 ```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
+npm install
 npm run dev
 ```
 
-## Built with
+Abra no navegador o endereço informado pelo Vite. Para gerar e testar a versão de produção, execute `npm run build` e `npm run preview`.
 
-- TanStack Start
-- TypeScript
-- React
-- Tailwind CSS
+O jogo funciona no navegador, sem conta ou banco de dados. O progresso fica em memória e é reiniciado ao atualizar a página. As perguntas ficam em `src/game/content.ts` e as regras em `src/game/engine.ts`.

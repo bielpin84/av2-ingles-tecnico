@@ -118,7 +118,9 @@ export function ChallengeCard({
       )}
 
       {/* Options */}
-      <div className={`mt-6 grid gap-3 sm:grid-cols-2 ${result === "correct" ? "pointer-events-none" : ""}`}>
+      <div
+        className={`mt-6 grid gap-3 sm:grid-cols-2 ${result === "correct" ? "pointer-events-none" : ""}`}
+      >
         {challenge.options.map((option, i) => {
           const isPickedWrong = result === "wrong" && selected === i;
           const isCorrect = result === "correct" && selected === i;
@@ -170,8 +172,12 @@ export function ChallengeCard({
             <XCircle className="h-4.5 w-4.5" />
             Not quite.
           </p>
-          <p className="mt-1.5 text-sm leading-relaxed text-foreground/85">{challenge.feedbackWrong}</p>
-          <p className="mt-2 font-mono text-xs text-muted-foreground">score: -25 · try another option</p>
+          <p className="mt-1.5 text-sm leading-relaxed text-foreground/85">
+            {challenge.feedbackWrong}
+          </p>
+          <p className="mt-2 font-mono text-xs text-muted-foreground">
+            score: -25 · try another option
+          </p>
         </div>
       )}
 
@@ -182,7 +188,9 @@ export function ChallengeCard({
               <CheckCircle2 className="h-4.5 w-4.5" />
               Correct
             </p>
-            <p className="mt-1.5 text-sm leading-relaxed text-foreground/85">{challenge.feedbackCorrect}</p>
+            <p className="mt-1.5 text-sm leading-relaxed text-foreground/85">
+              {challenge.feedbackCorrect}
+            </p>
             {challenge.effects.length > 0 && (
               <div className="mt-3 flex flex-wrap gap-2">
                 {challenge.effects.map((flag) => (
@@ -201,7 +209,9 @@ export function ChallengeCard({
             <div
               className={`rounded-xl border p-4 ${STAGE_SOFT[phase.id]} ${STAGE_BORDER[phase.id]}`}
             >
-              <p className={`font-display text-sm font-bold tracking-wide ${STAGE_TEXT_CLASS(phase.id)}`}>
+              <p
+                className={`font-display text-sm font-bold tracking-wide ${STAGE_TEXT_CLASS(phase.id)}`}
+              >
                 PHASE COMPLETE — {phase.title} ✓
               </p>
               <p className="mt-1.5 text-sm leading-relaxed text-foreground/85">{phase.summary}</p>

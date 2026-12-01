@@ -32,9 +32,7 @@ export function StatusPanel({ flags, log }: Props) {
             const locked = flag === "deploymentReady" || flag === "deployed";
             return (
               <li key={flag} className="flex items-center justify-between gap-3">
-                <span
-                  className={`text-sm ${done ? "text-foreground" : "text-muted-foreground"}`}
-                >
+                <span className={`text-sm ${done ? "text-foreground" : "text-muted-foreground"}`}>
                   {FLAG_LABELS[flag]}
                 </span>
                 {done ? (

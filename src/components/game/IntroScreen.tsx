@@ -43,7 +43,8 @@ export function IntroScreen({ onStart }: { onStart: () => void }) {
             Complete the team’s messages and get the software ready to release.
           </blockquote>
           <figcaption className="mt-2 text-sm text-muted-foreground">
-            You are part of an international development team preparing <strong>Version 2.0</strong>.
+            You are part of an international development team preparing <strong>Version 2.0</strong>
+            .
           </figcaption>
         </figure>
 
@@ -56,7 +57,9 @@ export function IntroScreen({ onStart }: { onStart: () => void }) {
                 <span className="font-mono">{i + 1}</span>
                 {p.title}
               </span>
-              {i < phases.length - 1 && <ArrowRight className="h-3.5 w-3.5 text-muted-foreground/60" />}
+              {i < phases.length - 1 && (
+                <ArrowRight className="h-3.5 w-3.5 text-muted-foreground/60" />
+              )}
             </div>
           ))}
         </div>
